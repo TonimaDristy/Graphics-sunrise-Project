@@ -1,22 +1,28 @@
-[Demo](https://github.com/TonimaDristy/Graphics-sunrise-Project/blob/main/Screenshot%202026-04-21%20152108.png)
-
 🚀 Build an Animated 2D Scene in OpenGL/GLUT!
 
- Developed a full animated environment in C++.Featuring moving cars, trucks, a rotating windmill, a glowing sun, and flowing river effects.
+## 📸 Demo
 
-Also added interactive vehicle speed control, where:
+<p align="center">
+  <img src="https://github.com/TonimaDristy/Graphics-sunrise-Project/raw/main/Screenshot%202026-04-21%20152108.png" width="600"/>
+</p>
 
-🔹 Speed increases if the Right Arrow is pressed
+📝 Description
 
-🔹 Speed decreases if the Left Arrow is pressed
+Developed a full animated 2D environment in **C++ using OpenGL/GLUT**.  
+The scene includes moving vehicles, dynamic elements, and interactive controls.
 
-💻This project helped me improve:
+🎮 Features
+- 🚗 Moving cars and trucks  
+- 🌅 Glowing sun animation  
+- 🌬 Rotating windmill  
+- 🌊 Flowing river effect  
+- 🎛 Interactive speed control  
 
--Real-time animations with glutTimerFunc()
+⌨ Controls
+- ➡ Increase speed → Right Arrow  
+- ⬅ Decrease speed → Left Arrow  
 
--Interactive controls using keyboard events
-
--Accurate shape drawing with glBegin() / glVertex()
-
--Transformations (translate, scale, rotate) -Structuring multiple animated components in one scene⭐️
-
+💻 What I Learned
+- Real-time animation using `glutTimerFunc()`  
+- Handling user input in OpenGL  
+- Creating smooth motion effects  
